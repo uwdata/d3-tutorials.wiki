@@ -19,10 +19,10 @@ Highly recommended topics are **bolded**.
   - **[Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Web/JavaScript)**
   - **[JavaScript Garden](http://bonsaiden.github.io/JavaScript-Garden/)** is a good reference to language quirks and gotchas.
 
-- Debugging: 
+- __Debugging__: 
   - Learn to use **[the Webkit Inspector](http://jtaby.com/blog/2012/04/23/modern-web-development-part-1)** (or Firebug if you’re a firefox fan.)
     - *Learn useful short keys* – the basic one is *cmd+shift+I* for opening inspector.  Then you can learn more by clicking the gear button on the bottom right and see the shortcuts tab
-  - use a linter to avoid syntactic bugs such as [JSHint](http://www.jshint.com/) (gjslint, jslint are the other two alternatives.)
+  - __Use a linter to avoid syntactic bugs such as [JSHint](http://www.jshint.com/)__. (gjslint, jslint are the other two alternatives.)
 
 - To write modular code, consider [Browserify](http://browserify.org) or [AMD](https://github.com/amdjs/amdjs-api/wiki/AMD) and [requirejs](http://requirejs.org). 
 
@@ -30,18 +30,6 @@ Highly recommended topics are **bolded**.
   - [JavaScript: The Good Parts](http://www.amazon.com/JavaScript-Good-Parts-Douglas-Crockford/dp/0596517742) is a popular classic but it has also been criticized as a bit too religious!
   - [Addy Osmani's list of good JavaScript style guide](https://plus.google.com/+AddyOsmani/posts/h37ZvatmKqV)
 
-
-- Javascript Frameworks - here are a few popular ones:
-  - Backbone.js - Simple MVC Backbone
-    - [Backbone Fundamentals](http://addyosmani.github.io/backbone-fundamentals/)
-  - Angular.js - better but takes more time to learn (say 1-2 weeks to really understand concepts)
-    - Start with [egghead.io](http://egghead.io) and [thinkster.io](http://thinkster.io).  
-    - Angular's official document is a pain.  When you look at it, make sure to look at comments so you learn from others' confusion.  Hopefully the community is big, so it should get better overtime though.
-    - Use [yeoman](yeoman.io)
-    - Useful stuff from mg-newsletter
-      - [Angular for jQuery developer](http://www.ng-newsletter.com/posts/angular-for-the-jquery-developer.html?utm_source=ng-newsletter&utm_campaign=5e1542e9ab-AngularJS_Newsletter_11_19_1311_18_2013&utm_medium=email&utm_term=0_fa61364f13-5e1542e9ab-93794813)
-    - Make sure to have AngularJS Batarang in Chrome so you can debug *scope*.
-  - React.js
 
 - Useful Library
   - [Lodash](https://github.com/lodash/lodash), a utility library, is helpful for writing javascript with functional programming paradigm.  However, sometimes d3 helpers are enough.   (Note: Lodash is an arguably better fork of [underscore](http://underscorejs.org))
@@ -55,6 +43,19 @@ Highly recommended topics are **bolded**.
   - Simply use npm script (See [Vega](http://www.github.com/vega/vega) / [Datalib]](http://www.github.com/vega/datalib).)
   - Use [Gulp](http://gulpjs.com/), a a streaming build system 
   - Grunt, which is a config-based build system. (Gulp is easier though) 
+
+- Javascript Frameworks - here are a few popular ones:
+  - Backbone.js - Simple MVC Backbone
+    - [Backbone Fundamentals](http://addyosmani.github.io/backbone-fundamentals/)
+  - Angular.js - better but takes more time to learn (say 1-2 weeks to really understand concepts)
+    - Start with [egghead.io](http://egghead.io) and [thinkster.io](http://thinkster.io).  
+    - Angular's official document is a pain.  When you look at it, make sure to look at comments so you learn from others' confusion.  Hopefully the community is big, so it should get better overtime though.
+    - Use [yeoman](yeoman.io)
+    - Useful stuff from mg-newsletter
+      - [Angular for jQuery developer](http://www.ng-newsletter.com/posts/angular-for-the-jquery-developer.html?utm_source=ng-newsletter&utm_campaign=5e1542e9ab-AngularJS_Newsletter_11_19_1311_18_2013&utm_medium=email&utm_term=0_fa61364f13-5e1542e9ab-93794813)
+    - Make sure to have AngularJS Batarang in Chrome so you can debug *scope*.
+  - React.js
+
 
 ### d3.js
 
