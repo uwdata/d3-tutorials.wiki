@@ -9,6 +9,9 @@
     <li>
       <a href="http://trifacta.github.io/vega">Vega</a> - A declarative language for representing visualizations. Vega will parse a visualization specification to produce a JavaScript-based visualization, using either HTML Canvas or SVG rendering. Vega is particularly useful for creating programs that produce visualizations as output.
     </li>
+    <li>
+      <a href="http://trifacta.github.io/vega-lite”>Vega-Lite</a> - A declarative language for representing visualizations. Vega will parse a visualization specification to produce a JavaScript-based visualization, using either HTML Canvas or SVG rendering. Vega is particularly useful for creating programs that produce visualizations as output.
+    </li>
     <li><a href="http://processing.org">Processing</a> or <a href="http://p5js.org">p5.js</a> - A popular Java-like graphics and interaction language and IDE. Processing has a strong user community with many examples. p5.js is a sister project for JavaScript.</li>
     <li><a href="http://protovis.org">Protovis</a> - JavaScript visualization language, predecessor of d3.</li>
     <li>HTML/JavaScript/XML - use standard web technologies to build the visualization. You may use libraries such as <a href="http://jQuery.com">jQuery</a> and the <a href="https://developers.google.com/maps/">Google Maps API</a> to help build your visualization.</li>
