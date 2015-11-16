@@ -3,8 +3,8 @@
 
 - **Basics:**
   - **Mozilla Develop Network ([HTML](https://developer.mozilla.org/en-US/learn/html), [CSS](https://developer.mozilla.org/en-US/learn/css)).**
-  - [CSS Zen Garden](http://www.csszengarden.com/)
   - Learn about [CSS Flexbox](http://css-tricks.com/snippets/css/a-guide-to-flexbox/), [Normalize.css](http://necolas.github.io/normalize.css/)
+  - [CSS Zen Garden](http://www.csszengarden.com/)
 
 - Extras
   - [Sass](http://sass-lang.com/) is easy to learn and powerful way to write
