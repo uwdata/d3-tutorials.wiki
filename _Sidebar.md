@@ -1,6 +1,6 @@
 __Resources__
 
-- [[Web Development]]
+- [[Visualization Tools]]
+- [[Web Development]] (HTML, CSS, Javascript)
 - [[D3]]
 - [[Version Control]]
-
