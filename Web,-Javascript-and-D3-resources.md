@@ -70,7 +70,7 @@ Highly recommended topics are **bolded**.
 
 ### Editor
 - Beginner? Start with:
-  - [Sublime Text](sublimetext.com) with [Emmet](emmet.io) and SublimeLinter/JSHint 
-  - [Atom](atom.io)
+  - [Sublime Text](http://sublimetext.com) with [Emmet](http://emmet.io) and SublimeLinter/JSHint 
+  - [Atom](http://atom.io)
 - Like IDE and willing to pay? [Webstorm](http://www.jetbrains.com/webstorm/) is a good option.
 - [Dash](kapeli.com/dash) for quick documentation look up.
