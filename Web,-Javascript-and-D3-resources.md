@@ -8,7 +8,7 @@
 
 - Extras
   - [Sass](http://sass-lang.com/) is easy to learn and powerful way to write
-  - [Compass](http://compass-style.org/) contains a lot of reusable patterns. 
+  - [Compass](http://compass-style.org/) contains a lot of reusable patterns for scss. 
   - [Twitter Bootstrap](getbootstrap.com) and [Foundation](http://foundation.zurb.com/) are popular templates.  
 
 ### Javascript
