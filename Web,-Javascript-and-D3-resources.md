@@ -1,3 +1,5 @@
+Highly recommended topics are **bolded**.
+
 
 ### HTML, CSS 
 
