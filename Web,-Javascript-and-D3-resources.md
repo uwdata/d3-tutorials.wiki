@@ -22,7 +22,7 @@ Highly recommended topics are **bolded**.
 - Debugging: 
   - Learn to use **[the Webkit Inspector](http://jtaby.com/blog/2012/04/23/modern-web-development-part-1)** (or Firebug if you’re a firefox fan.)
     - *Learn useful short keys* – the basic one is *cmd+shift+I* for opening inspector.  Then you can learn more by clicking the gear button on the bottom right and see the shortcuts tab
-  - use a linter to avoid syntactic bugs (Choose one from [JSHint](http://www.jshint.com/), gjslint, jslint.)
+  - use a linter to avoid syntactic bugs such as [JSHint](http://www.jshint.com/) (gjslint, jslint are the other two alternatives.)
 
 - [Addy Osmani's list of good JavaScript style guide](https://plus.google.com/+AddyOsmani/posts/h37ZvatmKqV)
 
