@@ -27,7 +27,7 @@ Highly recommended topics are **bolded**.
 - [Addy Osmani's list of good JavaScript style guide](https://plus.google.com/+AddyOsmani/posts/h37ZvatmKqV)
 
 - Javascript MVC
-  - **Backbone.js** - Simple MVC Backbone
+  - Backbone.js - Simple MVC Backbone
     - [Backbone Fundamentals](http://addyosmani.github.io/backbone-fundamentals/)
   - Angular.js - better but takes more time to learn (say 1-2 weeks to really understand concepts)
     - Start with [egghead.io](http://egghead.io) and [thinkster.io](http://thinkster.io).  
@@ -36,16 +36,21 @@ Highly recommended topics are **bolded**.
     - Useful stuff from mg-newsletter
       - [Angular for jQuery developer](http://www.ng-newsletter.com/posts/angular-for-the-jquery-developer.html?utm_source=ng-newsletter&utm_campaign=5e1542e9ab-AngularJS_Newsletter_11_19_1311_18_2013&utm_medium=email&utm_term=0_fa61364f13-5e1542e9ab-93794813)
     - Make sure to have AngularJS Batarang in Chrome so you can debug *scope*.
+  - React.js
 
 - To write modular code, consider [Browserify](http://browserify.org) or [AMD](https://github.com/amdjs/amdjs-api/wiki/AMD) and [requirejs](http://requirejs.org).  
 
 - Javascript Library like [Lodash](https://github.com/lodash/lodash) (An arguably better fork of [underscore](http://underscorejs.org) is helpful for writing javascript with functional programming paradigm. – make sure to use them only if you need.  Sometimes d3 helpers are enough.
 
 - Need an in-memory database for your vis prototype? - try [datavore](https://github.com/StanfordHCI/datavore) or [crossfilter](http://square.github.io/crossfilter/)
-- Syntax alternatives: CoffeeScript, TypeScript
 
-- build tools: Use Gulp. (Grunt is still popular but not as easy as gulp.)
+- Syntax alternatives: CoffeeScript, __TypeScript__
+  - TypeScript is worth considering especially for larger projects since you can leverage static analysis of types to avoid more bugs. 
 
+- build tools - a few options:
+  - Simply use npm script (See [Vega](http://www.github.com/vega/vega) / [Datalib]](http://www.github.com/vega/datalib).)
+  - Use [Gulp](http://gulpjs.com/), a a streaming build system 
+  - Grunt, which is a config-based build system. (Gulp is easier though) 
 
 ### d3.js
 
@@ -58,7 +63,9 @@ Highly recommended topics are **bolded**.
 
 - More extensive list of examples can be found in [d3's tutorial page](https://github.com/mbostock/d3/wiki/Tutorials) and [Christophe Viau's gallery](http://christopheviau.com/d3list/gallery.html).
 
-### Tips
-- Beginner? Start with [Sublime Text](sublimetext.com) with [Emmet](emmet.io) and SublimeLinter/JSHint 
+### Editor
+- Beginner? Start with:
+  - [Sublime Text](sublimetext.com) with [Emmet](emmet.io) and SublimeLinter/JSHint 
+  - [Atom](atom.io)
 - Like IDE and willing to pay? [Webstorm](http://www.jetbrains.com/webstorm/) is a good option.
 - [Dash](kapeli.com/dash) for quick documentation look up.
