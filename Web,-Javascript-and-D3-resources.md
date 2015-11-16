@@ -18,15 +18,20 @@ Highly recommended topics are **bolded**.
 - **Fundamental JavaScript Concepts**
   - **[Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Web/JavaScript)**
   - **[JavaScript Garden](http://bonsaiden.github.io/JavaScript-Garden/)** is a good reference to language quirks and gotchas.
-  - [JavaScript: The Good Parts](http://www.amazon.com/JavaScript-Good-Parts-Douglas-Crockford/dp/0596517742) is a popular classic but it has also been criticized as a bit too religious!
+
 - Debugging: 
   - Learn to use **[the Webkit Inspector](http://jtaby.com/blog/2012/04/23/modern-web-development-part-1)** (or Firebug if you’re a firefox fan.)
     - *Learn useful short keys* – the basic one is *cmd+shift+I* for opening inspector.  Then you can learn more by clicking the gear button on the bottom right and see the shortcuts tab
   - use a linter to avoid syntactic bugs such as [JSHint](http://www.jshint.com/) (gjslint, jslint are the other two alternatives.)
 
-- [Addy Osmani's list of good JavaScript style guide](https://plus.google.com/+AddyOsmani/posts/h37ZvatmKqV)
+- To write modular code, consider [Browserify](http://browserify.org) or [AMD](https://github.com/amdjs/amdjs-api/wiki/AMD) and [requirejs](http://requirejs.org). 
 
-- Javascript MVC
+- More Style Guides
+  - [JavaScript: The Good Parts](http://www.amazon.com/JavaScript-Good-Parts-Douglas-Crockford/dp/0596517742) is a popular classic but it has also been criticized as a bit too religious!
+  - [Addy Osmani's list of good JavaScript style guide](https://plus.google.com/+AddyOsmani/posts/h37ZvatmKqV)
+
+
+- Javascript Frameworks - here are a few popular ones:
   - Backbone.js - Simple MVC Backbone
     - [Backbone Fundamentals](http://addyosmani.github.io/backbone-fundamentals/)
   - Angular.js - better but takes more time to learn (say 1-2 weeks to really understand concepts)
@@ -38,16 +43,15 @@ Highly recommended topics are **bolded**.
     - Make sure to have AngularJS Batarang in Chrome so you can debug *scope*.
   - React.js
 
-- To write modular code, consider [Browserify](http://browserify.org) or [AMD](https://github.com/amdjs/amdjs-api/wiki/AMD) and [requirejs](http://requirejs.org).  
+- Useful Library
+  - [Lodash](https://github.com/lodash/lodash), a utility library, is helpful for writing javascript with functional programming paradigm.  However, sometimes d3 helpers are enough.   (Note: Lodash is an arguably better fork of [underscore](http://underscorejs.org))
+  - [Bacon.js](https://baconjs.github.io/) - functional reactive programming library
+  - Need an in-memory database for your vis prototype? - try [datavore](https://github.com/StanfordHCI/datavore) or [crossfilter](http://square.github.io/crossfilter/)
 
-- Javascript Library like [Lodash](https://github.com/lodash/lodash) (An arguably better fork of [underscore](http://underscorejs.org) is helpful for writing javascript with functional programming paradigm. – make sure to use them only if you need.  Sometimes d3 helpers are enough.
-
-- Need an in-memory database for your vis prototype? - try [datavore](https://github.com/StanfordHCI/datavore) or [crossfilter](http://square.github.io/crossfilter/)
-
-- Syntax alternatives: CoffeeScript, __TypeScript__
+- Syntax alternatives: __TypeScript__, CoffeeScript
   - TypeScript is worth considering especially for larger projects since you can leverage static analysis of types to avoid more bugs. 
 
-- build tools - a few options:
+- Build tools - a few options:
   - Simply use npm script (See [Vega](http://www.github.com/vega/vega) / [Datalib]](http://www.github.com/vega/datalib).)
   - Use [Gulp](http://gulpjs.com/), a a streaming build system 
   - Grunt, which is a config-based build system. (Gulp is easier though) 
