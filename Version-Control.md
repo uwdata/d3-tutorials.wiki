@@ -7,7 +7,6 @@
 - Github
   - Use Github's issue tracker, so you can refer to issues in your commit messages using # followed by issue no.
   - Working in a team? Use Github's [Pull Request](https://help.github.com/articles/using-pull-requests) so you can do code review. 
-    - [Pull Request Workflows](http://cesium.agi.com/2013/10/08/GitHub-Pull-Request-Workflows/) by Patrick Cozzi 
   - Extras 
     - [Interactive Rebase](https://help.github.com/articles/interactive-rebase)
     - Need to merge multiple repos (e.g. using [datavore](https://github.com/StanfordHCI/datavore) in another project)?  Use [git subtree](https://help.github.com/articles/working-with-subtree-merge) and DO NOT use [git submodule](http://ayende.com/blog/4746/the-problem-with-git-submodules).
