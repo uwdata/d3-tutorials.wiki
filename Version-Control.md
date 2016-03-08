@@ -2,6 +2,7 @@
 
 - Git Tutorials
   - [Git Official Docs](http://git-scm.com/doc)
+  - [Atlassian's Git Tutorials](https://www.atlassian.com/git/tutorials/)
   - [Visual Git Guide](http://marklodato.github.io/visual-git-guide/index-en.html)
   - [A Successful Branching Model](http://nvie.com/posts/a-successful-git-branching-model/)
 - Github
