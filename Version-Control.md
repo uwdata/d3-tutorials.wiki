@@ -13,8 +13,7 @@
     - [Github Cheatsheet](https://github.com/tiimgreen/github-cheat-sheet#gitio)
 - GUI
   - Using git with command line is generally fast but using [SourceTree](http://sourcetreeapp.com/) is easier  for reviewing your code before committing or committing a part of your changes and reduce chances that you will run a wrong command (such as push wrong branch to master).
-  - [GitX](https://rowanj.github.io/gitx/) is a simple GUI that can also be started from the command line.
-  
+  - [GitX](https://rowanj.github.io/gitx/) is a simple GUI that can also be started from the command line.  
 
 ### FAQs  & Tips
 - [Atomic Commit](http://en.wikipedia.org/wiki/Atomic_commit) is a good practice
