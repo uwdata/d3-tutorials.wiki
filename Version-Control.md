@@ -14,7 +14,7 @@
   - [GitX](https://rowanj.github.io/gitx/) is a simple GUI that can also be started from the command line.  
 
 ### FAQs  & Tips
-- [Atomic Commit](http://en.wikipedia.org/wiki/Atomic_commit) is a good practice
+- **[Atomic Commit](http://en.wikipedia.org/wiki/Atomic_commit) is a good practice**
 - [Stash](http://git-scm.com/book/en/Git-Tools-Stashing) is useful when you have unfinished messy things and need to switch branches to work on something else.
 - [Interactive Rebase](https://help.github.com/articles/interactive-rebase) is useful for making your commit logs cleaner. 
 
