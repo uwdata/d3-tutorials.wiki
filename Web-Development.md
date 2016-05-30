@@ -26,7 +26,7 @@ Highly recommended topics are **bolded**.
 
   - __Use a linter to avoid syntactic bugs such as [JSHint](http://www.jshint.com/)__. (gjslint, jslint are the other two alternatives.)
 
-- To write modular code, consider [Browserify](http://browserify.org) or [AMD](https://github.com/amdjs/amdjs-api/wiki/AMD) and [requirejs](http://requirejs.org). 
+- To write modular code, consider **[WebPack](https://webpack.github.io/) or [Browserify](http://browserify.org)** (or [AMD](https://github.com/amdjs/amdjs-api/wiki/AMD) and [requirejs](http://requirejs.org)). 
 
 - More Style Guides
   - [JavaScript: The Good Parts](http://www.amazon.com/JavaScript-Good-Parts-Douglas-Crockford/dp/0596517742) is a popular classic but it has also been criticized as a bit too religious!
