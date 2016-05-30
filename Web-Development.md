@@ -60,7 +60,8 @@ Highly recommended topics are **bolded**.
 
 ### Editor
 - Beginner? Start with:
+  - Visual Studio Code
   - [Sublime Text](http://sublimetext.com) with [Emmet](http://emmet.io) and SublimeLinter/JSHint 
-  - [Atom](http://atom.io)
+  - ~~[Atom](http://atom.io)~~ (We do not recommend Atom as it's often too slow for larger projects.)
 - Like IDE and willing to pay? [Webstorm](http://www.jetbrains.com/webstorm/) is a good option.
 - [Dash](kapeli.com/dash) for quick documentation look up.
