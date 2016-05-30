@@ -19,7 +19,7 @@ Highly recommended topics are **bolded**.
   - **[JavaScript Garden](http://bonsaiden.github.io/JavaScript-Garden/)** is a good reference to language quirks and gotchas.
 
 - __Debugging__: 
-  - Learn to use **[the Webkit Inspector](http://jtaby.com/blog/2012/04/23/modern-web-development-part-1)** (or Firebug if you’re a firefox fan.)
+  - Learn to use **[the Chrome Inspector](http://jtaby.com/blog/2012/04/23/modern-web-development-part-1)** (or Firebug if you’re a firefox fan.)
     - *Learn useful short keys* – the basic one is *cmd+shift+I* for opening inspector.  Then you can learn more by clicking the gear button on the bottom right and see the shortcuts tab
     - **Learn to use breakpoint to debug**. 
   - For unit testing, learn how to connect Visual Studio Code to unit testing tools (e.g., [connect Mocha to VSCode](http://blog.wolksoftware.com/setting-up-your-typescript-vs-code-development-environment#5-debugging-mocha-tests_1)).
