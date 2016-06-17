@@ -19,4 +19,11 @@
 - [Interactive Rebase](https://help.github.com/articles/interactive-rebase) is useful for making your commit logs cleaner. 
 
 - Need to merge multiple repos (e.g. using [datavore](https://github.com/StanfordHCI/datavore) in another project)?  Use [git subtree](https://help.github.com/articles/working-with-subtree-merge) and DO NOT use [git submodule](http://ayende.com/blog/4746/the-problem-with-git-submodules).
-    
+
+#### Three ways to merge a pull request
+
+- Github's merge squash = `git rebase -i master` and squash all commits + push result to master
+
+- Github merge =  `git checkout master && git merge <branch> —no-ff`
+
+- If you want linear history without squashing, manually do `git checkout master && git merge <branch>`  (without `—no-ff`)  would make the result linear too.
