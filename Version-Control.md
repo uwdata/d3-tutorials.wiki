@@ -2,15 +2,16 @@
 
 - Git Tutorials
   - [Git Official Docs](http://git-scm.com/doc)
-  - [Atlassian's Git Tutorials](https://www.atlassian.com/git/tutorials/)
+  - [**Atlassian's Git Tutorials**](https://www.atlassian.com/git/tutorials/)
   - [Visual Git Guide](http://marklodato.github.io/visual-git-guide/index-en.html)
   - [A Successful Branching Model](http://nvie.com/posts/a-successful-git-branching-model/)
 - Github
+  - **[Guide](https://guides.github.com/)**
   - Use Github's issue tracker, so you can refer to issues in your commit messages using # followed by issue no.
   - Working in a team? Use Github's [Pull Request](https://help.github.com/articles/using-pull-requests) so you can do code review.     
   - [Github Cheatsheet](https://github.com/tiimgreen/github-cheat-sheet#gitio)
 - GUI
-  - Using git with command line is generally fast but using [SourceTree](http://sourcetreeapp.com/) is easier  for reviewing your code before committing or committing a part of your changes and reduce chances that you will run a wrong command (such as push wrong branch to master).
+  - Using git with command line is generally fast but using [**SourceTree**](http://sourcetreeapp.com/) is easier  for reviewing your code before committing or committing a part of your changes and reduce chances that you will run a wrong command (such as push wrong branch to master).
   - [GitX](https://rowanj.github.io/gitx/) is a simple GUI that can also be started from the command line.  
 
 ### FAQs  & Tips
